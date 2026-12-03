@@ -33,11 +33,14 @@ Here are some ideas to get you started:
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   3 hrs 31 mins       █████████████░░░░░░░░░░░░   51.54 % 
-Other                    3 hrs 18 mins       ████████████░░░░░░░░░░░░░   48.46 % 
+TeX                      41 mins             ███████░░░░░░░░░░░░░░░░░░   29.15 % 
+Other                    38 mins             ███████░░░░░░░░░░░░░░░░░░   26.96 % 
+JSON                     26 mins             █████░░░░░░░░░░░░░░░░░░░░   18.61 % 
+Diff                     21 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.41 % 
+Python                   11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.91 % 
 
 💻 Operating System: 
-Mac                      6 hrs 50 mins       █████████████████████████   100.00 % 
+Mac                      2 hrs 22 mins       █████████████████████████   100.00 % 
 ```
 
 
