@@ -33,14 +33,14 @@ Here are some ideas to get you started:
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-TypeScript               2 hrs 27 mins       ██████████░░░░░░░░░░░░░░░   39.16 % 
-Other                    1 hr 38 mins        ███████░░░░░░░░░░░░░░░░░░   26.28 % 
-Markdown                 1 hr 8 mins         █████░░░░░░░░░░░░░░░░░░░░   18.08 % 
-Python                   43 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.61 % 
-JSON                     15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.02 % 
+TypeScript               2 hrs 12 mins       █████████░░░░░░░░░░░░░░░░   36.69 % 
+Other                    1 hr 38 mins        ███████░░░░░░░░░░░░░░░░░░   27.48 % 
+Markdown                 1 hr 8 mins         █████░░░░░░░░░░░░░░░░░░░░   18.91 % 
+Python                   43 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.15 % 
+JSON                     15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.20 % 
 
 💻 Operating System: 
-Mac                      6 hrs 16 mins       █████████████████████████   100.00 % 
+Mac                      5 hrs 59 mins       █████████████████████████   100.00 % 
 ```
 
 
