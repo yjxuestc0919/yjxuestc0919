@@ -33,11 +33,10 @@ Here are some ideas to get you started:
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-TypeScript               52 mins             ████████████████████████░   94.57 % 
-Markdown                 2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.43 % 
+No Activity Tracked This Week
 
 💻 Operating System: 
-Mac                      55 mins             █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 
