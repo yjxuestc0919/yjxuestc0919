@@ -33,10 +33,13 @@ Here are some ideas to get you started:
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    16 mins             █████████████████████████   100.00 % 
+Other                    3 hrs 30 mins       ████████████████░░░░░░░░░   65.12 % 
+HTML                     1 hr 14 mins        ██████░░░░░░░░░░░░░░░░░░░   22.99 % 
+BibTeX                   37 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.56 % 
+TeX                      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
 
 💻 Operating System: 
-Mac                      16 mins             █████████████████████████   100.00 % 
+Mac                      5 hrs 22 mins       █████████████████████████   100.00 % 
 ```
 
 
